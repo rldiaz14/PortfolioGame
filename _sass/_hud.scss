@@ -4,6 +4,16 @@
 // Phase 02 - HUD Component
 // ==========================================
 
+// HUD Container
+
+#hero .hud-container {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 1920px;
+  margin-inline: auto;
+}
+
 // HUD Frame
 #hero .hero-hud {
   display: block;

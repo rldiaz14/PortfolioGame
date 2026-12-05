@@ -145,3 +145,29 @@ $display	Barlow Condensed, sans-serif
 - `git diff --check` terminó con código 0. Git advierte de una futura conversión LF a CRLF en `.gitignore`. La advertencia no bloquea el cierre.
 
 **Fase 03 pendiente de autorización.**
+
+5. Fase 03 — Implementación 01: HUD Container
+
+**Estado: técnicamente validada, pendiente de commit y push.**
+
+Rama `feature/hud-integration`, con `c4c01e6` como commit base.
+
+- `index.md` contiene una sola instancia de `.hud-container` dentro de `#hero`. La inclusión de `_includes/hud.html` coloca `.hero-hud` como hijo directo del contenedor en ambas salidas HTML.
+- `_sass/_hud.scss` define `position: relative`, `display: block`, `width: 100%`, `max-width: 1920px` y `margin-inline: auto` para el contenedor. El marco conserva `position: relative`, `width: 100%` y `height: auto`. El límite de ancho produce un marco máximo de **1920 × 600 px** y conserva la proporción **16:5**. El alto del contenedor incluye el margen inferior del marco.
+
+| Medición en el navegador | Contenedor (ancho × alto) | Marco (ancho × alto) |
+| --- | --- | --- |
+| Prueba manual (valores redondeados) | 932 × 322 px | 932 × 291 px |
+| Reproducción de la auditoría | 932 × 322,05 px | 932 × 291,25 px |
+| Ventana amplia en la auditoría | 1920 × 640 px | 1920 × 600 px |
+
+La auditoría confirmó `position: relative` en ambos elementos. La medición manual también registró `correctOffsetParent: true`.
+
+- Los SVG generados coinciden byte por byte con el SVG de `c4c01e6`. La única diferencia con el archivo local son los finales de línea LF/CRLF. La comparación tras normalizarlos fue idéntica y la observación es no bloqueante.
+- Pages (`/PortfolioGame/`) y Docker (`/`) compilaron correctamente con Jekyll 4.4.1, Ruby 3.2.11, Bundler 4.0.10 y `BUNDLE_FROZEN=true`. La validación partió de una copia de `c4c01e6` a la que se aplicaron solo los dos archivos de esta implementación.
+- La portada conserva los textos, los botones y las demás secciones. El CSS restante y las otras siete páginas HTML coinciden con el commit base. Los cambios locales pendientes de contacto quedaron fuera de la validación.
+- `git diff --check c4c01e6 -- index.md _sass/_hud.scss` terminó con código `0`.
+
+**Incidente de regeneración.** Durante la prueba manual, Jekyll incorporó los cambios tras reiniciar el servicio Docker. La causa de la falta de regeneración automática queda pendiente de determinar.
+
+**Implementación 02 — HUD Identity pendiente de autorización.**

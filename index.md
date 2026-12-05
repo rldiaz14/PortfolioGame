@@ -7,7 +7,9 @@ title: "Home"
   <div class="hero-glow"></div>
   <div class="hero-glow2"></div>
 
-  {% include hud.html %}
+  <div class="hud-container">
+    {% include hud.html %}
+  </div>
 
   <div class="hero-tag">Game Developer & AI Engineer</div>
   <h1 class="hero-name">
