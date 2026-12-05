@@ -1,0 +1,7 @@
+<div class="d-flex justify-content-center gap-4 my-4">
+  {% for link in site.data.contact_links %}
+    <a href="{{ link.url | escape }}" aria-label="{{ link.label | escape }}"{% if link.new_tab %} target="_blank" rel="noopener"{% endif %}>
+      {% include {{ link.icon }} %}
+    </a>
+  {% endfor %}
+</div>

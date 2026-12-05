@@ -5,6 +5,9 @@ baseurl: "/PortfolioGame"
 github_username: rldiaz14
 markdown: kramdown
 
+exclude:
+  - AGENTS.md
+
 include:
   - _pages
 

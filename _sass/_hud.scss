@@ -1,0 +1,14 @@
+
+// ==========================================
+// GamePortfolio HUD
+// Phase 02 - HUD Component
+// ==========================================
+
+// HUD Frame
+#hero .hero-hud {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: clamp(1rem, 3vw, 2.5rem);
+  position: relative;
+}

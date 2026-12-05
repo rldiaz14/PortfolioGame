@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 600">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-8, .cls-10, .cls-12, .cls-13, .cls-15, .cls-17, .cls-19, .cls-20, .cls-21, .cls-22, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-33, .cls-34, .cls-35, .cls-37, .cls-38, .cls-39, .cls-40 {
+        fill: none;
+      }
+
+      .cls-1, .cls-3, .cls-15, .cls-17, .cls-20, .cls-34, .cls-37, .cls-38, .cls-39, .cls-40 {
+        stroke: #d946ef;
+      }
+
+      .cls-1, .cls-4, .cls-8, .cls-33 {
+        stroke-width: 3px;
+      }
+
+      .cls-1, .cls-8, .cls-15, .cls-30 {
+        opacity: .6;
+      }
+
+      .cls-2, .cls-3, .cls-42, .cls-11, .cls-43, .cls-32 {
+        opacity: .8;
+      }
+
+      .cls-2, .cls-3, .cls-15, .cls-27, .cls-30, .cls-31 {
+        stroke-width: 2px;
+      }
+
+      .cls-2, .cls-8, .cls-10, .cls-12, .cls-14, .cls-22, .cls-23, .cls-25, .cls-26, .cls-29, .cls-32 {
+        stroke: #00cfff;
+      }
+
+      .cls-42, .cls-44, .cls-11, .cls-45, .cls-46, .cls-47 {
+        fill: #d946ef;
+      }
+
+      .cls-48 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-49 {
+        fill: #ecfeff;
+      }
+
+      .cls-49, .cls-50, .cls-51, .cls-52 {
+        opacity: .45;
+      }
+
+      .cls-53, .cls-23, .cls-32 {
+        fill: #67e8f9;
+      }
+
+      .cls-4, .cls-6, .cls-11, .cls-19, .cls-21 {
+        stroke: #f0abfc;
+      }
+
+      .cls-5, .cls-6 {
+        opacity: .5;
+      }
+
+      .cls-5, .cls-6, .cls-13, .cls-14, .cls-21, .cls-34 {
+        stroke-width: 4px;
+      }
+
+      .cls-5, .cls-13, .cls-30, .cls-33 {
+        stroke: #67e8f9;
+      }
+
+      .cls-7 {
+        fill: #475569;
+      }
+
+      .cls-7, .cls-18, .cls-35 {
+        stroke: #94a3b8;
+      }
+
+      .cls-44, .cls-54 {
+        opacity: .6;
+      }
+
+      .cls-55, .cls-16, .cls-36, .cls-52 {
+        fill: #030712;
+      }
+
+      .cls-9, .cls-16 {
+        stroke: #475569;
+      }
+
+      .cls-9, .cls-56, .cls-41 {
+        fill: #101a2a;
+      }
+
+      .cls-10, .cls-26, .cls-37, .cls-38 {
+        stroke-width: 12px;
+      }
+
+      .cls-10, .cls-37 {
+        opacity: .15;
+      }
+
+      .cls-57 {
+        fill: #16243a;
+      }
+
+      .cls-58 {
+        fill: #f0abfc;
+      }
+
+      .cls-12, .cls-22, .cls-39, .cls-40 {
+        stroke-width: 24px;
+      }
+
+      .cls-12, .cls-40 {
+        opacity: .06;
+      }
+
+      .cls-14, .cls-59, .cls-54, .cls-60, .cls-61, .cls-43 {
+        fill: #00cfff;
+      }
+
+      .cls-62 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-46, .cls-61 {
+        opacity: .4;
+      }
+
+      .cls-59, .cls-26, .cls-47, .cls-38 {
+        opacity: .2;
+      }
+
+      .cls-63, .cls-18 {
+        fill: #334155;
+      }
+
+      .cls-64 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-65 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-50 {
+        fill: #fae8ff;
+      }
+
+      .cls-19, .cls-25 {
+        opacity: .35;
+      }
+
+      .cls-19, .cls-25, .cls-28 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-20, .cls-23 {
+        opacity: .18;
+        stroke-width: 10px;
+      }
+
+      .cls-22, .cls-39 {
+        opacity: .08;
+      }
+
+      .cls-24, .cls-28, .cls-36 {
+        stroke: #000;
+      }
+
+      .cls-24, .cls-36 {
+        stroke-width: 6px;
+      }
+
+      .cls-66, .cls-31 {
+        opacity: .65;
+      }
+
+      .cls-27 {
+        opacity: .85;
+        stroke: #030712;
+      }
+
+      .cls-67 {
+        fill: #64748b;
+      }
+
+      .cls-68 {
+        fill: #94a3b8;
+      }
+
+      .cls-31 {
+        stroke: #f8fafc;
+      }
+
+      .cls-69, .cls-51 {
+        fill: #f8fafc;
+      }
+
+      .cls-70 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-71 {
+        fill: #0a101c;
+      }
+
+      .cls-41 {
+        stroke: #334155;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="576" y1="520" x2="576" y2="562" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".25" stop-color="#cbd5e1"/>
+      <stop offset=".5" stop-color="#64748b"/>
+      <stop offset=".75" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#5d6a7d"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="1499.913" y1="525" x2="1499.913" y2="597" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0abfc"/>
+      <stop offset=".45" stop-color="#d946ef"/>
+      <stop offset="1" stop-color="#7e22ce"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="1379.913" y1="577" x2="1859.913" y2="577" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101a2a"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="1344" y1="38" x2="1344" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".2273" stop-color="#cbd5e1"/>
+      <stop offset=".4818" stop-color="#64748b"/>
+      <stop offset=".7485" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#415569"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="420.783" y1="381.3696" x2="420.783" y2="309.3696" gradientTransform="translate(0 384.3696) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset=".45" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <g id="_01_Background" data-name="01_Background">
+    <rect class="cls-57" x="0" width="1920" height="600"/>
+  </g>
+  <g id="_04_Central_Composition" data-name="04_Central_Composition">
+    <g id="_09_Left_Hexagon_Module" data-name="09_Left_Hexagon_Module">
+      <polygon id="_02_Left_Hexagon_Outer" data-name="02_Left_Hexagon_Outer" class="cls-8" points="315 222.0577 225 222.0577 180 300 225 377.9423 315 377.9423 360 300 315 222.0577"/>
+      <polygon id="_06_Left_Hexagon_Outer_Halo" data-name="06_Left_Hexagon_Outer_Halo" class="cls-10" points="315 222.0577 225 222.0577 180 300 225 377.9423 315 377.9423 360 300 315 222.0577"/>
+      <polygon id="_05_Left_Hexagon_Glow" data-name="05_Left_Hexagon_Glow" class="cls-12" points="315 222.0577 225 222.0577 180 300 225 377.9423 315 377.9423 360 300 315 222.0577"/>
+      <polygon id="_03_Left_Hexagon_Inner" data-name="03_Left_Hexagon_Inner" class="cls-25" points="309 232.45 231 232.45 192 300 231 367.55 309 367.55 348 300 309 232.45"/>
+      <polygon id="_04_Left_Hexagon_Core" data-name="04_Left_Hexagon_Core" class="cls-41" points="303 242.8425 237 242.8425 204 300 237 357.1575 303 357.1575 336 300 303 242.8425"/>
+      <g id="_07_Left_Hexagon_Accents" data-name="07_Left_Hexagon_Accents">
+        <line id="_07.1_Left_Hexagon_Accent_Top" data-name="07.1_Left_Hexagon_Accent_Top" class="cls-13" x1="246" y1="222.0577" x2="294" y2="222.0577"/>
+        <line id="_07.2_Left_Hexagon_Accent_Bottom" data-name="07.2_Left_Hexagon_Accent_Bottom" class="cls-5" x1="246" y1="377.9423" x2="294" y2="377.9423"/>
+      </g>
+      <g id="_08_Left_Hexagon_Internal_Details" data-name="08_Left_Hexagon_Internal_Details">
+        <circle id="_08.1_Left_Hexagon_Internal_Ring" data-name="08.1_Left_Hexagon_Internal_Ring" class="cls-30" cx="270" cy="300" r="27"/>
+        <circle id="_08.2_Left_Hexagon_Internal_Node" data-name="08.2_Left_Hexagon_Internal_Node" class="cls-32" cx="270" cy="300" r="8"/>
+      </g>
+    </g>
+    <g id="_10_Right_Hexagon_Module" data-name="10_Right_Hexagon_Module">
+      <polygon id="_02_Right_Hexagon_Outer" data-name="02_Right_Hexagon_Outer" class="cls-1" points="1695 222.0577 1605 222.0577 1560 300 1605 377.9423 1695 377.9423 1740 300 1695 222.0577"/>
+      <polygon id="_06_Right_Hexagon_Outer_Halo" data-name="06_Right_Hexagon_Outer_Halo" class="cls-37" points="1695 222.0577 1605 222.0577 1560 300 1605 377.9423 1695 377.9423 1740 300 1695 222.0577"/>
+      <polygon id="_05_Right_Hexagon_Glow" data-name="05_Right_Hexagon_Glow" class="cls-40" points="1695 222.0577 1605 222.0577 1560 300 1605 377.9423 1695 377.9423 1740 300 1695 222.0577"/>
+      <polygon id="_03_Right_Hexagon_Inner" data-name="03_Right_Hexagon_Inner" class="cls-19" points="1689 232.45 1611 232.45 1572 300 1611 367.55 1689 367.55 1728 300 1689 232.45"/>
+      <polygon id="_04_Left_Hexagon_Core-2" data-name="04_Left_Hexagon_Core" class="cls-41" points="1683 242.8425 1617 242.8425 1584 300 1617 357.1575 1683 357.1575 1716 300 1683 242.8425"/>
+      <g id="_07_Right_Hexagon_Accents" data-name="07_Right_Hexagon_Accents">
+        <line id="_07.1_Right_Hexagon_Accent_Top" data-name="07.1_Right_Hexagon_Accent_Top" class="cls-21" x1="1626" y1="222.0577" x2="1674" y2="222.0577"/>
+        <line id="_07.2_Right_Hexagon_Accent_Bottom" data-name="07.2_Right_Hexagon_Accent_Bottom" class="cls-6" x1="1626" y1="377.9423" x2="1674" y2="377.9423"/>
+      </g>
+      <g id="_08_Right_Hexagon_Internal_Details" data-name="08_Right_Hexagon_Internal_Details">
+        <circle id="_08.1_Right_Hexagon_Internal_Ring" data-name="08.1_Right_Hexagon_Internal_Ring" class="cls-15" cx="1650" cy="300" r="27"/>
+        <circle id="_08.2_Right_Hexagon_Internal_Node" data-name="08.2_Right_Hexagon_Internal_Node" class="cls-11" cx="1650" cy="300" r="8"/>
+      </g>
+    </g>
+    <g id="_11_Left_Circuit_Module" data-name="11_Left_Circuit_Module">
+      <line id="_11.1_Left_Circuit_Horizontal" data-name="11.1_Left_Circuit_Horizontal" class="cls-29" x1="360" y1="300" x2="480" y2="300"/>
+      <line id="_11.2_Left_Circuit_Diagonal" data-name="11.2_Left_Circuit_Diagonal" class="cls-29" x1="480" y1="300" x2="520" y2="260"/>
+      <line id="_11.3_Left_Circuit_Terminal_Line" data-name="11.3_Left_Circuit_Terminal_Line" class="cls-29" x1="520" y1="260" x2="600" y2="260"/>
+      <circle id="_11.4_Left_Circuit_Terminal_Ring" data-name="11.4_Left_Circuit_Terminal_Ring" class="cls-2" cx="600" cy="260" r="9"/>
+      <circle id="_11.5_Left_Circuit_Terminal_Node" data-name="11.5_Left_Circuit_Terminal_Node" class="cls-53" cx="600" cy="260" r="3"/>
+    </g>
+    <g id="_12_Right_Circuit_Module" data-name="12_Right_Circuit_Module">
+      <line id="_11.1_Right_Circuit_Horizontal" data-name="11.1_Right_Circuit_Horizontal" class="cls-17" x1="1560" y1="300" x2="1440" y2="300"/>
+      <line id="_11.2_Right_Circuit_Diagonal" data-name="11.2_Right_Circuit_Diagonal" class="cls-17" x1="1440" y1="300" x2="1400" y2="340"/>
+      <line id="_11.3_Right_Circuit_Terminal_Line" data-name="11.3_Right_Circuit_Terminal_Line" class="cls-17" x1="1400" y1="340" x2="1320" y2="340"/>
+      <circle id="_11.4_Right_Circuit_Terminal_Ring" data-name="11.4_Right_Circuit_Terminal_Ring" class="cls-3" cx="1320" cy="340" r="9"/>
+      <circle id="_11.5_Right_Circuit_Terminal_Node" data-name="11.5_Right_Circuit_Terminal_Node" class="cls-58" cx="1320" cy="340" r="3"/>
+    </g>
+  </g>
+  <g id="_03_Lower_Frame" data-name="03_Lower_Frame">
+    <rect id="_09.Lower_Dark_Support" data-name="09.Lower_Dark_Support" class="cls-71" x="0" y="488" width="1920" height="80"/>
+    <path id="_08.Lower_Metallic_Shadow" data-name="08.Lower_Metallic_Shadow" class="cls-55" d="M1152,556H0v-42h1110c16.402,16.402,25.598,25.598,42,42h0Z"/>
+    <path id="_07.Lower_Metallic_Bar" data-name="07.Lower_Metallic_Bar" class="cls-70" d="M1152,562H0v-42h1110c16.402,16.402,25.598,25.598,42,42h0Z"/>
+    <path id="_11_Lower_Metallic_Bevel_Top" data-name="11_Lower_Metallic_Bevel_Top" class="cls-52" d="M1122,532H0v-12h1110c4.6863,4.6863,7.3137,7.3137,12,12h0Z"/>
+    <path id="_10_Lower_Metallic_Bevel_Bottom" data-name="10_Lower_Metallic_Bevel_Bottom" class="cls-51" d="M1152,562H0v-12h1140c4.6863,4.6863,7.3137,7.3137,12,12h0Z"/>
+    <path id="_06.Lower_Magenta_Shadow" data-name="06.Lower_Magenta_Shadow" class="cls-55" d="M1919.913,589h-840s0,0,0,0c28.1177-28.1178,43.8822-43.8823,71.9999-72h768.0001S1919.913,589,1919.913,589Z"/>
+    <path id="_05_Upper_Main_Bar" data-name="05_Upper_Main_Bar" class="cls-48" d="M1919.913,597h-840s0,0,0,0c28.1177-28.1178,43.8822-43.8823,71.9999-72h768.0001S1919.913,597,1919.913,597Z"/>
+    <path id="_13_Lower_Magenta_Bevel_Top" data-name="13_Lower_Magenta_Bevel_Top" class="cls-52" d="M1920,535h-778s0,0,0,0l10-10h768S1920,535,1920,535Z"/>
+    <path id="_12_Lower_Magenta_Bevel_Bottom" data-name="12_Lower_Magenta_Bevel_Bottom" class="cls-50" d="M1919.913,597h-840s0,0,0,0c3.9052-3.9052,6.0948-6.0948,10-10h830S1919.913,597,1919.913,597Z"/>
+    <line id="_04.Lower_Glow_Border" data-name="04.Lower_Glow_Border" class="cls-34" x1="0" y1="490" x2="1920" y2="490"/>
+    <line id="_15_Lower_Glow_Outer_Halo" data-name="15_Lower_Glow_Outer_Halo" class="cls-39" x1="0" y1="490" x2="1920" y2="490"/>
+    <line id="_14_Lower_Glow_Halo" data-name="14_Lower_Glow_Halo" class="cls-38" x1="0" y1="490" x2="1920" y2="490"/>
+    <g id="_03.Lower_Vent_Details" data-name="03.Lower_Vent_Details">
+      <polygon id="_03.5_Lower_Vent_05" data-name="03.5_Lower_Vent_05" class="cls-63" points="757.3084 497.8862 742.3389 498.0207 730.7786 512.554 745.7481 512.4195 757.3084 497.8862"/>
+      <polygon id="_03.4_Lower_Vent_04" data-name="03.4_Lower_Vent_04" class="cls-63" points="865.3084 497.446 850.3389 497.5805 838.7786 512.1138 853.7481 511.9793 865.3084 497.446"/>
+      <polygon id="_03.3_Lower_Vent_03" data-name="03.3_Lower_Vent_03" class="cls-63" points="793.3084 497.6416 778.3389 497.7762 766.7786 512.3095 781.7481 512.1749 793.3084 497.6416"/>
+      <polygon id="_03.2_Lower_Vent_02" data-name="03.2_Lower_Vent_02" class="cls-63" points="829.3084 497.8373 814.3389 497.9719 802.7786 512.5051 817.7481 512.3706 829.3084 497.8373"/>
+      <polygon id="_03.2_Lower_Vent_01" data-name="03.2_Lower_Vent_01" class="cls-63" points="901.2214 497.446 886.2519 497.5805 874.6916 512.1138 889.6611 511.9793 901.2214 497.446"/>
+    </g>
+    <line id="_17_Lower_Accent_Halo" data-name="17_Lower_Accent_Halo" class="cls-20" x1="1510.087" y1="585" x2="1661.913" y2="585"/>
+    <line id="_16_Lower_Accent_Line" data-name="16_Lower_Accent_Line" class="cls-4" x1="1510.087" y1="585" x2="1661.913" y2="585"/>
+    <g id="_18_Lower_Status_Indicators" data-name="18_Lower_Status_Indicators">
+      <rect id="_18.6_Lower_Indicator_06" data-name="18.6_Lower_Indicator_06" class="cls-45" x="485.9565" y="535" width="18" height="10" transform="translate(989.913 1080) rotate(-180)"/>
+      <rect id="_18.5_Lower_Indicator_05" data-name="18.5_Lower_Indicator_05" class="cls-45" x="455.9565" y="535" width="18" height="10" transform="translate(929.913 1080) rotate(-180)"/>
+      <rect id="_18.4_Lower_Indicator_04" data-name="18.4_Lower_Indicator_04" class="cls-42" x="426.0435" y="535" width="18" height="10" transform="translate(870.087 1080) rotate(-180)"/>
+      <rect id="_18.3_Lower_Indicator_03" data-name="18.3_Lower_Indicator_03" class="cls-44" x="395.9565" y="535" width="18" height="10" transform="translate(809.913 1080) rotate(-180)"/>
+      <rect id="_18.2_Lower_Indicator_02" data-name="18.2_Lower_Indicator_02" class="cls-46" x="366.0435" y="535" width="18" height="10" transform="translate(750.087 1080) rotate(-180)"/>
+      <rect id="_18.1_Lower_Indicator_01" data-name="18.1_Lower_Indicator_01" class="cls-47" x="336.0435" y="535" width="18" height="10" transform="translate(690.087 1080) rotate(-180)"/>
+    </g>
+    <rect id="_02.Lower_Metallic_Bar" data-name="02.Lower_Metallic_Bar" class="cls-69" x="120" y="555" width="480" height="4"/>
+    <path id="_01.Lower_Inset_Panel" data-name="01.Lower_Inset_Panel" class="cls-64" d="M1859.913,585h-480c6.2484-6.2484,9.7516-9.7516,16-16h464S1859.913,585,1859.913,585Z"/>
+    <g id="_19_Lower_Fasteners" data-name="19_Lower_Fasteners">
+      <circle id="_19.1_Lower_Fastener_01" data-name="19.1_Lower_Fastener_01" class="cls-7" cx="28.0435" cy="507.9022" r="5"/>
+      <circle id="_19.2_Lower_Fastener_02" data-name="19.2_Lower_Fastener_02" class="cls-7" cx="1891.9565" cy="508.0978" r="5"/>
+      <line id="_19.3_Lower_Fastener_Slot_01" data-name="19.3_Lower_Fastener_Slot_01" class="cls-28" x1="25.0435" y1="510.1658" x2="31.0435" y2="505.9266"/>
+      <line id="_19.4_Lower_Fastener_Slot_02" data-name="19.4_Lower_Fastener_Slot_02" class="cls-28" x1="1889.0435" y1="510.0218" x2="1895.0435" y2="505.7826"/>
+    </g>
+    <path id="_20_Lower_Mechanical_Panel" data-name="20_Lower_Mechanical_Panel" class="cls-9" d="M890,529h-198c-8.5915,8.5915-13.4085,13.4085-22,22h0s198,0,198,0c8.5915-8.5915,13.4085-13.4085,22-22h0Z"/>
+    <path id="_21_Lower_Mechanical_Inner_Bevel" data-name="21_Lower_Mechanical_Inner_Bevel" class="cls-16" d="M882,532h-188l-16,16h0s188,0,188,0c6.2484-6.2484,9.7516-9.7516,16-16h0Z"/>
+    <g>
+      <circle id="_24.4_Upper_LED_04" data-name="24.4_Upper_LED_04" class="cls-45" cx="697.2826" cy="540.5217" r="3"/>
+      <circle id="_24.3_Upper_LED_03" data-name="24.3_Upper_LED_03" class="cls-46" cx="709.2826" cy="540.5217" r="3"/>
+      <circle id="_24.2_Upper_LED_02" data-name="24.2_Upper_LED_02" class="cls-45" cx="862.1739" cy="540.9783" r="3"/>
+      <circle id="_24.1_Upper_LED_01" data-name="24.1_Upper_LED_01" class="cls-46" cx="850.1739" cy="540.9783" r="3"/>
+    </g>
+    <g id="_22_Upper_Electronic_Connectors" data-name="22_Upper_Electronic_Connectors">
+      <rect id="_22.8_Upper_Connector_08" data-name="22.8_Upper_Connector_08" class="cls-67" x="720" y="536" width="8" height="8"/>
+      <rect id="_22.7_Upper_Connector_07" data-name="22.7_Upper_Connector_07" class="cls-67" x="736" y="536" width="8" height="8"/>
+      <rect id="_22.6_Upper_Connector_06" data-name="22.6_Upper_Connector_06" class="cls-67" x="752" y="536" width="8" height="8"/>
+      <rect id="_22.5_Upper_Connector_05" data-name="22.5_Upper_Connector_05" class="cls-67" x="768" y="536" width="8" height="8"/>
+      <rect id="_22.4_Upper_Connector_04" data-name="22.4_Upper_Connector_04" class="cls-67" x="784" y="536" width="8" height="8"/>
+      <rect id="_22.3_Upper_Connector_03" data-name="22.3_Upper_Connector_03" class="cls-67" x="800" y="536" width="8" height="8"/>
+      <rect id="_22.2_Upper_Connector_02" data-name="22.2_Upper_Connector_02" class="cls-67" x="816" y="536" width="8" height="8"/>
+      <rect id="_22.1_Upper_Connector_01" data-name="22.1_Upper_Connector_01" class="cls-67" x="832" y="536" width="8" height="8"/>
+    </g>
+    <g id="_23_Upper_Connector_Highlights" data-name="23_Upper_Connector_Highlights">
+      <rect id="_23.8_Upper_Connector_08" data-name="23.8_Upper_Connector_08" class="cls-35" x="720" y="543.5" width="8" height="1"/>
+      <rect id="_23.7_Upper_Connector_07" data-name="23.7_Upper_Connector_07" class="cls-35" x="736" y="543.5" width="8" height="1"/>
+      <rect id="_23.6_Upper_Connector_06" data-name="23.6_Upper_Connector_06" class="cls-35" x="752" y="543.5" width="8" height="1"/>
+      <rect id="_23.5_Upper_Connector_05" data-name="23.5_Upper_Connector_05" class="cls-35" x="768" y="543.5" width="8" height="1"/>
+      <rect id="_23.4_Upper_Connector_04" data-name="23.4_Upper_Connector_04" class="cls-35" x="784" y="543.5" width="8" height="1"/>
+      <rect id="_23.3_Upper_Connector_03" data-name="23.3_Upper_Connector_03" class="cls-35" x="800" y="543.5" width="8" height="1"/>
+      <rect id="_23.2_Upper_Connector_02" data-name="23.2_Upper_Connector_02" class="cls-35" x="816" y="543.5" width="8" height="1"/>
+      <rect id="_23.1_Upper_Connector_01" data-name="23.1_Upper_Connector_01" class="cls-35" x="832" y="543.5" width="8" height="1"/>
+    </g>
+    <g id="_25_Upper_Mechanical_Joint" data-name="25_Upper_Mechanical_Joint" class="cls-66">
+      <line id="_25.1_Upper_Mechanical_Seam" data-name="25.1_Upper_Mechanical_Seam" class="cls-27" x1="207.5" y1="533.4871" x2="189.486" y2="549"/>
+      <line id="_25.2_Upper_Mechanical_Seam" data-name="25.2_Upper_Mechanical_Seam" class="cls-31" x1="204.514" y1="531" x2="186.5" y2="546.5129"/>
+    </g>
+    <g id="_26_Lower_Industrial_Identification" data-name="26_Lower_Industrial_Identification">
+      <path class="cls-68" d="M1769.4716,577.2734v-.958h3.1152v2.2657q-.4541.3501-1.3154.6152t-1.7461.2656q-1.1235,0-1.958-.374-.835-.375-1.2549-1.0713-.4204-.6958-.4199-1.5156,0-.8877.4687-1.5791.4688-.69,1.3721-1.0596.6885-.2827,1.7139-.2832,1.333,0,2.083.4443.7485.4453.9639,1.2286l-1.4356.2128q-.1509-.4189-.5684-.6611-.4174-.2432-1.0429-.2422-.9478,0-1.5059.4766-.5595.4775-.5595,1.417,0,1.0122.5664,1.5185.5669.5069,1.4843.5069.4541,0,.9112-.1416c.3037-.0948.5654-.209.7832-.3438v-.7217H1769.4716Z"/>
+      <path class="cls-68" d="M1773.9198,579.3652v-5.6884h2.3194q1.3183,0,1.7187.0849c.4102.085.7539.2715,1.0303.5567q.4145.4292.415,1.1084,0,.5229-.2392.8808c-.1592.2383-.3623.4248-.6074.5606q-.3692.2036-.75.2695-.5171.082-1.4991.082h-.9424v2.1455H1773.9198ZM1775.3651,574.6387v1.6142h.7911q.854,0,1.1425-.0888c.1924-.0596.3428-.1534.4522-.2793q.1626-.1905.1631-.4424,0-.3106-.2295-.5127t-.5811-.252q-.2592-.0395-1.04-.039H1775.3651Z"/>
+      <path class="cls-68" d="M1783.0214,577.8477v-1.0899h2.6953v1.0899H1783.0214Z"/>
+      <path class="cls-68" d="M1791.3124,573.6533q1.0401,0,1.626.5899.6987.6987.6982,2.3164,0,1.6142-.7031,2.3203-.5815.583-1.6211.582-1.0444,0-1.6846-.6377t-.6396-2.2763q0-1.607.7031-2.3125Q1790.2729,573.6523,1791.3124,573.6533ZM1791.3124,574.5576c-.166,0-.3144.042-.4443.126s-.2315.2344-.3028.4521c-.0947.2813-.1416.7569-.1416,1.4239q0,1.0019.127,1.3759c.085.2491.1914.4161.3203.4981.1279.083.2754.124.4414.124s.3145-.042.4444-.126.2314-.2343.3027-.4521q.1421-.419.1416-1.4199,0-1.0005-.127-1.376-.1274-.3735-.3193-.5Q1791.5614,574.5576,1791.3124,574.5576Z"/>
+      <path class="cls-68" d="M1799.1884,578.3525v1.0127h-4.8096q.0777-.5742.4688-1.0888t1.5429-1.3633q.9273-.687,1.1377-.9317.2827-.3369.2832-.6669,0-.3648-.2461-.5616c-.165-.1299-.3916-.1953-.6816-.1953-.2861,0-.5146.0684-.6836.2051q-.2534.2065-.293.6836l-1.3671-.1094q.1215-.8994.7666-1.292.6445-.3911,1.6113-.3916,1.0591,0,1.665.4541.605.4541.6055,1.1289,0,.3838-.1729.7315-.1743.3471-.5498.7275-.249.252-.8984.7256-.6489.4731-.8223.6289c-.1162.1035-.2099.2041-.2812.3027H1799.1884Z"/>
+      <path class="cls-68" d="M1802.455,579.4619l1.7725-5.8828h1.0302l-1.792,5.8828H1802.455Z"/>
+      <path class="cls-68" d="M1808.7929,579.3652v-5.6425h1.4453v4.6845h3.5937v.958H1808.7929Z"/>
+      <path class="cls-68" d="M1814.5693,576.5557q0-.8687.3271-1.459.2446-.4351.667-.7803t.9248-.5117q.6694-.2256,1.543-.2256,1.582,0,2.5322.7803.9492.7793.9492,2.1689,0,1.3784-.9424,2.1563-.9419.7778-2.5195.7773-1.5967,0-2.5391-.7734Q1814.5697,577.9136,1814.5693,576.5557ZM1816.0585,576.5166q0,.9668.5615,1.4648.5611.4996,1.4258.4991.8643,0,1.419-.4951.5537-.4937.5537-1.4844,0-.9771-.5391-1.459-.5405-.4805-1.4336-.4805-.8935,0-1.4404.4864Q1816.059,575.5356,1816.0585,576.5166Z"/>
+      <path class="cls-68" d="M1823.6562,579.3652l-1.709-5.6884h1.4795l1.0791,3.9072,1.3086-3.9072h1.7187l1.2549,3.9736,1.0986-3.9736h1.4551l-1.7383,5.6884h-1.5332l-1.4258-4.2529-1.4209,4.2529H1823.6562Z"/>
+      <path class="cls-68" d="M1832.079,579.3652v-5.6884h5.3076v.9619h-3.8623v1.2617h3.5938v.958h-3.5938v1.5488h3.9991v.958H1832.079Z"/>
+      <path class="cls-68" d="M1838.7538,579.3652v-5.6884h3.042q1.147,0,1.668.1533t.832.5449.3125.8965q0,.6401-.4736,1.0576-.4732.416-1.416.5254.4687.2168.7744.4775.3047.2593.8222.9239l.8741,1.1093h-1.7285l-1.045-1.2382q-.5566-.6636-.7617-.836-.2051-.1728-.4346-.2363-.2299-.0645-.7275-.0645h-.293v2.375H1838.7538ZM1840.1991,576.082h1.0694q1.04,0,1.2988-.0693.2593-.0703.4053-.2412c.0976-.1133.1465-.2559.1465-.4268q0-.2871-.1924-.4638-.1934-.1758-.5449-.2227-.1758-.019-1.0547-.0195h-1.128V576.082Z"/>
+    </g>
+  </g>
+  <g id="_02_Upper_Frame" data-name="02_Upper_Frame">
+    <rect id="_09_Upper_Dark_Support" data-name="09_Upper_Dark_Support" class="cls-71" x="-.2523" y="32" width="1920" height="80"/>
+    <path id="_08_Upper_Metallic_Shadow" data-name="08_Upper_Metallic_Shadow" class="cls-55" d="M1920,86H809.9999c-16.402-16.402-25.5979-25.598-41.9999-42h0s1152,0,1152,0v42Z"/>
+    <path id="_07_Upper_Metallic_Bar" data-name="07_Upper_Metallic_Bar" class="cls-62" d="M1920,80H809.9999c-16.402-16.402-25.5979-25.598-41.9999-42h0s1152,0,1152,0v42Z"/>
+    <g>
+      <path id="_11_Upper_Metallic_Bevel_Bottom" data-name="11_Upper_Metallic_Bevel_Bottom" class="cls-52" d="M1920,68H779.9999c-4.6862,4.6863-7.3137,7.3137-11.9999,12h0s1152,0,1152,0v-12Z"/>
+      <path id="_10_Upper_Metallic_Bevel_Top" data-name="10_Upper_Metallic_Bevel_Top" class="cls-51" d="M1920,38H779.9999c-4.6862,4.6863-7.3137,7.3137-11.9999,12h0s1152,0,1152,0v-12Z"/>
+    </g>
+    <path id="_06_Upper_Cyan_Shadow" data-name="06_Upper_Cyan_Shadow" class="cls-55" d="M840.783,11H.783v72h768.0001c28.1177-28.1177,43.8822-43.8822,71.9999-71.9999h0Z"/>
+    <path id="_05_Upper_Main_Bar-2" data-name="05_Upper_Main_Bar" class="cls-65" d="M840.783,3H.783v72h768.0001c28.1177-28.1177,43.8822-43.8822,71.9999-71.9999h0Z"/>
+    <path id="_13_Upper_Cyan_Bevel_Bottom" data-name="13_Upper_Cyan_Bevel_Bottom" class="cls-52" d="M778,65H0v10h768c3.9052-3.9052,6.0948-6.0948,10-10h0Z"/>
+    <path id="_12_Upper_Cyan_Bevel_Top" data-name="12_Upper_Cyan_Bevel_Top" class="cls-49" d="M840.783,3H.783v10h830c3.9052-3.9052,6.0948-6.0948,10-10h0Z"/>
+    <line id="_04_Upper_Glow_Border" data-name="04_Upper_Glow_Border" class="cls-14" x1="-.087" y1="110" x2="1919.913" y2="110"/>
+    <line id="_15_Upper_Glow_Outer_Halo" data-name="15_Upper_Glow_Outer_Halo" class="cls-22" x1="0" y1="110" x2="1920" y2="110"/>
+    <line id="_14_Upper_Glow_Halo" data-name="14_Upper_Glow_Halo" class="cls-26" x1="0" y1="110" x2="1920" y2="110"/>
+    <g id="_03_Upper_Vent_Details" data-name="03_Upper_Vent_Details">
+      <polygon id="_03.5_Upper_Vent_05" data-name="03.5_Upper_Vent_05" class="cls-63" points="973.2649 88.1466 958.2954 88.2812 946.7351 102.8144 961.7046 102.6799 973.2649 88.1466"/>
+      <polygon id="_03.4_Upper_Vent_04" data-name="03.4_Upper_Vent_04" class="cls-63" points="1081.2649 87.7064 1066.2954 87.841 1054.7351 102.3743 1069.7046 102.2397 1081.2649 87.7064"/>
+      <polygon id="_03.3_Upper_Vent_03" data-name="03.3_Upper_Vent_03" class="cls-63" points="1009.2649 87.9021 994.2954 88.0366 982.7351 102.5699 997.7046 102.4354 1009.2649 87.9021"/>
+      <polygon id="_03.2_Upper_Vent_02" data-name="03.2_Upper_Vent_02" class="cls-63" points="1045.2649 88.0977 1030.2954 88.2323 1018.7351 102.7656 1033.7046 102.631 1045.2649 88.0977"/>
+      <polygon id="_03.1_Upper_Vent_01" data-name="03.1_Upper_Vent_01" class="cls-63" points="1117.1779 87.7064 1102.2084 87.841 1090.6481 102.3743 1105.6176 102.2397 1117.1779 87.7064"/>
+    </g>
+    <rect id="_02_Upper_Metallic_Highlight" data-name="02_Upper_Metallic_Highlight" class="cls-69" x="1320" y="41" width="480" height="4"/>
+    <path id="_01_Upper_Inset_Panel" data-name="01_Upper_Inset_Panel" class="cls-56" d="M524,31H60V15h480C533.7516,21.2484,530.2484,24.7516,524,31Z"/>
+    <line id="_17_Upper_Accent_Halo" data-name="17_Upper_Accent_Halo" class="cls-23" x1="264.0012" y1="15.4178" x2="403.9988" y2="14.5822"/>
+    <line id="_16_Upper_Accent_Line" data-name="16_Upper_Accent_Line" class="cls-33" x1="264.0012" y1="15" x2="403.9988" y2="15"/>
+    <g id="_18_Upper_Status_Indicators" data-name="18_Upper_Status_Indicators">
+      <rect id="_18.6_Upper_Indicator_06" data-name="18.6_Upper_Indicator_06" class="cls-59" x="1490.913" y="55" width="18" height="10"/>
+      <rect id="_18.5_Upper_Indicator_05" data-name="18.5_Upper_Indicator_05" class="cls-61" x="1460.913" y="55" width="18" height="10"/>
+      <rect id="_18.4_Upper_Indicator_04" data-name="18.4_Upper_Indicator_04" class="cls-54" x="1431" y="55" width="18" height="10"/>
+      <rect id="_18.3_Upper_Indicator_03" data-name="18.3_Upper_Indicator_03" class="cls-43" x="1400.913" y="55" width="18" height="10"/>
+      <rect id="_18.2_Upper_Indicator_02" data-name="18.2_Upper_Indicator_02" class="cls-60" x="1371" y="55" width="18" height="10"/>
+      <rect id="_18.1_Upper_Indicator_01" data-name="18.1_Upper_Indicator_01" class="cls-60" x="1341" y="55" width="18" height="10"/>
+    </g>
+    <g id="_19_Upper_Fasteners" data-name="19_Upper_Fasteners">
+      <circle id="_19.2_Upper_Fastener_02" data-name="19.2_Upper_Fastener_02" class="cls-18" cx="28" cy="91.5217" r="5"/>
+      <circle id="_19.1_Upper_Fastener_01" data-name="19.1_Upper_Fastener_01" class="cls-18" cx="1891.913" cy="91.7174" r="5"/>
+      <line id="_19.3_Upper_Fastener_Slot_01" data-name="19.3_Upper_Fastener_Slot_01" class="cls-24" x1="28.3536" y1="92.0193" x2="27.6464" y2="91.3122"/>
+      <line id="_19.4_Upper_Fastener_Slot_02" data-name="19.4_Upper_Fastener_Slot_02" class="cls-36" x1="1891.5" y1="91.0156" x2="1892.5" y2="92.0156"/>
+    </g>
+    <g id="_20_Upper_Mechanical_Module" data-name="20_Upper_Mechanical_Module">
+      <path id="_20_Upper_Mechanical_Panel" data-name="20_Upper_Mechanical_Panel" class="cls-9" d="M1250,49h-198c-8.5915,8.5915-13.4085,13.4085-22,22h0s198,0,198,0c8.5915-8.5915,13.4085-13.4085,22-22h0Z"/>
+      <path id="_21_Upper_Mechanical_Inner_Bevel" data-name="21_Upper_Mechanical_Inner_Bevel" class="cls-16" d="M1242,52h-188l-16,16h0s188,0,188,0c6.2484-6.2484,9.7516-9.7516,16-16h0Z"/>
+      <g id="_22_Upper_Electronic_Connectors-2" data-name="22_Upper_Electronic_Connectors">
+        <rect id="_22.8_Upper_Connector_08-2" data-name="22.8_Upper_Connector_08" class="cls-67" x="1080" y="56.0075" width="8" height="8"/>
+        <rect id="_22.7_Upper_Connector_07-2" data-name="22.7_Upper_Connector_07" class="cls-67" x="1096" y="56.0075" width="8" height="8"/>
+        <rect id="_22.6_Upper_Connector_06-2" data-name="22.6_Upper_Connector_06" class="cls-67" x="1112" y="56.0075" width="8" height="8"/>
+        <rect id="_22.5_Upper_Connector_05-2" data-name="22.5_Upper_Connector_05" class="cls-67" x="1128" y="56.0075" width="8" height="8"/>
+        <rect id="_22.4_Upper_Connector_04-2" data-name="22.4_Upper_Connector_04" class="cls-67" x="1144" y="56.0075" width="8" height="8"/>
+        <rect id="_22.3_Upper_Connector_03-2" data-name="22.3_Upper_Connector_03" class="cls-67" x="1160" y="56.0075" width="8" height="8"/>
+        <rect id="_22.2_Upper_Connector_02-2" data-name="22.2_Upper_Connector_02" class="cls-67" x="1176" y="56.0075" width="8" height="8"/>
+        <rect id="_22.1_Upper_Connector_01-2" data-name="22.1_Upper_Connector_01" class="cls-67" x="1192" y="56.0075" width="8" height="8"/>
+      </g>
+      <g id="_23_Upper_Connector_Highlights-2" data-name="23_Upper_Connector_Highlights">
+        <rect id="_23.8_Upper_Connector_08-2" data-name="23.8_Upper_Connector_08" class="cls-35" x="1080" y="55.5" width="8" height="1"/>
+        <rect id="_23.7_Upper_Connector_07-2" data-name="23.7_Upper_Connector_07" class="cls-35" x="1096" y="55.5" width="8" height="1"/>
+        <rect id="_23.6_Upper_Connector_06-2" data-name="23.6_Upper_Connector_06" class="cls-35" x="1112" y="55.5" width="8" height="1"/>
+        <rect id="_23.5_Upper_Connector_05-2" data-name="23.5_Upper_Connector_05" class="cls-35" x="1128" y="55.5" width="8" height="1"/>
+        <rect id="_23.4_Upper_Connector_04-2" data-name="23.4_Upper_Connector_04" class="cls-35" x="1144" y="55.5" width="8" height="1"/>
+        <rect id="_23.3_Upper_Connector_03-2" data-name="23.3_Upper_Connector_03" class="cls-35" x="1160" y="55.5" width="8" height="1"/>
+        <rect id="_23.2_Upper_Connector_02-2" data-name="23.2_Upper_Connector_02" class="cls-35" x="1176" y="55.5" width="8" height="1"/>
+        <rect id="_23.1_Upper_Connector_01-2" data-name="23.1_Upper_Connector_01" class="cls-35" x="1192" y="55.5" width="8" height="1"/>
+      </g>
+    </g>
+    <g id="_24_Upper_Micro_LED_Indicators" data-name="24_Upper_Micro_LED_Indicators">
+      <circle id="_24.4_Upper_LED_04-2" data-name="24.4_Upper_LED_04" class="cls-60" cx="1056" cy="60" r="3"/>
+      <circle id="_24.3_Upper_LED_03-2" data-name="24.3_Upper_LED_03" class="cls-61" cx="1068" cy="60" r="3"/>
+      <circle id="_24.2_Upper_LED_02-2" data-name="24.2_Upper_LED_02" class="cls-60" cx="1224" cy="60" r="3"/>
+      <circle id="_24.1_Upper_LED_01-2" data-name="24.1_Upper_LED_01" class="cls-61" cx="1212" cy="60" r="3"/>
+    </g>
+    <g id="_25_Upper_Mechanical_Joint-2" data-name="25_Upper_Mechanical_Joint">
+      <line id="_25.1_Upper_Mechanical_Seam-2" data-name="25.1_Upper_Mechanical_Seam" class="cls-27" x1="1712.5" y1="66.5129" x2="1730.514" y2="51"/>
+      <line id="_25.2_Upper_Mechanical_Seam-2" data-name="25.2_Upper_Mechanical_Seam" class="cls-31" x1="1715.486" y1="69" x2="1733.5" y2="53.4871"/>
+    </g>
+    <g id="_26_Upper_Industrial_Identification" data-name="26_Upper_Industrial_Identification">
+      <path class="cls-68" d="M74.7201,22.543v-1.2061h3.0816v2.8516q-.4497.4394-1.3018.7734t-1.7265.335q-1.1111,0-1.9371-.4717-.8254-.4702-1.2412-1.3477-.4153-.8759-.4155-1.9062,0-1.1177.4639-1.9873.4636-.8687,1.3569-1.333.6812-.356,1.6953-.3565,1.3191,0,2.0601.5596.7412.5581.9541,1.5449l-1.4199.2686q-.1502-.5274-.563-.833-.4131-.3047-1.0313-.3047-.9368,0-1.4897.6006-.553.6006-.5533,1.7822,0,1.2744.5606,1.9121.5603.6357,1.4683.6367.4489,0,.9003-.1777.4519-.1787.7754-.4326v-.9082H74.7201Z"/>
+      <path class="cls-68" d="M79.12,25.1748v-7.1582h2.294q1.3044,0,1.7002.1074.6086.1612,1.019.7012t.4107,1.3936q0,.6591-.2369,1.1083-.2365.4498-.601.7051c-.2432.1719-.4903.2842-.7417.3399q-.512.1025-1.4825.1025h-.9321v2.7002H79.12ZM80.5497,19.2275v2.0313h.7822q.8453,0,1.1304-.1123.2849-.1128.4468-.3516.1619-.2387.1616-.5566,0-.3911-.227-.6445c-.1514-.169-.3428-.2754-.5747-.3174q-.2564-.0484-1.0289-.0489H80.5497Z"/>
+      <path class="cls-68" d="M85.5536,23.2656v-1.372h2.666v1.372H85.5536Z"/>
+      <path class="cls-68" d="M91.0063,17.9873q1.029,0,1.6084.7422.6906.8789.6904,2.915,0,2.0318-.6953,2.92-.575.7324-1.6035.7324-1.0335,0-1.6665-.8037t-.6324-2.8633q0-2.0215.6953-2.9102Q89.9777,17.9873,91.0063,17.9873ZM91.0063,19.125q-.2461,0-.4395.1592-.1934.1582-.2993.5683-.1406.5318-.1401,1.792,0,1.2598.1254,1.7315.1253.4702.3165.6269.1904.1568.437.1563.2461,0,.4394-.1582.1934-.1597.2993-.5694.1407-.5273.1402-1.7871,0-1.2597-.1255-1.7314-.1253-.4702-.3164-.6289Q91.2528,19.1245,91.0063,19.125Z"/>
+      <path class="cls-68" d="M97.6859,25.1748h-1.3574v-5.1709q-.7441.7031-1.7534,1.04v-1.2451q.5317-.1758,1.1543-.667.6233-.4892.855-1.1445h1.1015V25.1748Z"/>
+      <path class="cls-68" d="M102.0277,25.2969l1.7535-7.4024h1.019l-1.7725,7.4024H102.0277Z"/>
+      <path class="cls-68" d="M108.2484,18.0166h1.4297v3.877q0,.9228.0533,1.1962.0915.4395.437.7061t.9443.2656q.6086,0,.9175-.2519.3091-.2505.3721-.6172.0622-.3662.0625-1.2158v-3.96h1.4296v3.7598q0,1.289-.1157,1.8213-.1157.5317-.4277.8984-.3113.3662-.833.583-.5215.2183-1.3618.2178-1.0144,0-1.5386-.2373-.5237-.2359-.8281-.6153-.3047-.3779-.4009-.7929-.1399-.6153-.1402-1.8164V18.0166Z"/>
+      <path class="cls-68" d="M115.3534,19.9893h1.2652v.7617q.2468-.3911.667-.6348t.9321-.2441q.8928,0,1.5161.708.6233.7075.623,1.9726,0,1.2994-.6274,2.0186-.6284.7207-1.5215.7207-.4255,0-.7705-.1709-.345-.1714-.727-.5859v2.6123h-1.357V19.9893ZM116.6962,22.4941c0,.583.1143,1.0127.3428,1.292q.3428.416.8354.417.4732,0,.7876-.3838.3135-.3823.314-1.2568,0-.8159-.3237-1.2109-.3238-.3955-.8018-.3955-.4973,0-.8262.3886Q116.6962,21.7314,116.6962,22.4941Z"/>
+      <path class="cls-68" d="M121.3954,19.9893h1.2652v.7617q.2468-.3911.667-.6348t.9321-.2441q.8928,0,1.5161.708.6233.7075.623,1.9726,0,1.2994-.6274,2.0186-.6284.7207-1.5215.7207-.4255,0-.7705-.1709-.345-.1714-.727-.5859v2.6123h-1.357V19.9893ZM122.7382,22.4941c0,.583.1143,1.0127.3428,1.292q.3427.416.8354.417.4732,0,.7876-.3838.3135-.3823.314-1.2568,0-.8159-.3237-1.2109-.3238-.3955-.8018-.3955-.4973,0-.8262.3886Q122.7382,21.7314,122.7382,22.4941Z"/>
+      <path class="cls-68" d="M130.4462,23.5244l1.3525.2295q-.2607.7515-.8237,1.1455t-1.4077.3926q-1.3381,0-1.98-.8838-.5076-.7075-.5073-1.7871,0-1.2891.6665-2.0186.6665-.7309,1.6855-.7304,1.1448,0,1.8067.7636.6614.7647.6323,2.3418h-3.3999q.0139.6109.3281.9493.3142.3398.7827.3398.3186,0,.5362-.1758Q130.3349,23.915,130.4462,23.5244ZM130.5238,22.1377q-.0146-.5962-.3046-.9063-.2894-.309-.7051-.3095-.4446,0-.7339.3271-.2901.3267-.2852.8887H130.5238Z"/>
+      <path class="cls-68" d="M134.2768,25.1748h-1.3575v-5.1855h1.2608v.7373q.3237-.523.582-.6885t.5869-.166q.4637,0,.8936.2588l-.4204,1.1962q-.3428-.2241-.6377-.2246-.2849,0-.4829.1582-.1978.1597-.3115.5743-.1136.4145-.1133,1.7382V25.1748Z"/>
+    </g>
+  </g>
+</svg>

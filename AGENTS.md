@@ -1,0 +1,147 @@
+AGENTS.md — PortfolioGame
+1. Propósito y alcance
+Este archivo establece las instrucciones de trabajo para Codex en el repositorio PortfolioGame. El objetivo inmediato es integrar correctamente el GamePortfolio HUD diseñado en Adobe Illustrator en la página principal de un portafolio profesional de Game Development e AI Engineering, preservando la arquitectura y el contenido existente.
+
+La implementación estática actual ya existe. No iniciar un sitio nuevo ni reemplazar el diseño completo. Primero verificar el estado real del repositorio, después corregir de forma incremental y comprobable.
+- Idioma de comunicación, planificación e informes: español. Conservar el contenido del sitio en inglés.
+- Entorno del usuario: Windows, CMD; repositorio habitual C:\Users\rldia\Documents\PortfolioGame. Usar comandos adecuados al entorno real de ejecución.
+- Trabajar por fases numeradas y pasos pequeños. Priorizar calidad, trazabilidad y compatibilidad, no cantidad de cambios.
+- La autorización para crear este documento no equivale a autorización para implementar todas sus propuestas. Cuando el usuario indique una fase o una corrección concreta, ejecutar solo ese alcance. No pasar a otra fase ni hacer refactorizaciones independientes sin autorización.
+2. Reglas de trabajo obligatorias
+1. Antes de editar, revisar git status --short, los archivos relevantes y las diferencias locales. Si existe otro AGENTS.md aplicable, respetar sus instrucciones y no borrar documentación útil.
+2. No descartar cambios previos del usuario ni de otros agentes. No usar comandos destructivos, git reset --hard, git clean -fd, ni sobrescribir archivos que contengan cambios ajenos. No hacer commit, push, despliegue ni instalar dependencias sin autorización.
+3. Presentar el objetivo del paso, archivos afectados, motivo y criterios de aceptación. Si el usuario ya autorizó expresamente la corrección, ejecutarla y verificarla; de lo contrario, solicitar autorización antes de modificar archivos.
+4. Conservar el diseño del SVG, las fuentes, los colores globales y las secciones no relacionadas con el HUD. No rediseñar navegación, tarjetas, About, Skills, Projects, Contact ni páginas individuales de proyectos como efecto secundario.
+5. Evitar modificaciones masivas, nuevas dependencias, cambios de nombres o rutas, migraciones de Sass y cambios de configuración sin una necesidad demostrada y autorización.
+6. Verificar cada cambio antes de avanzar: inspección del diff, compilación cuando esté disponible y pruebas visuales o funcionales pertinentes. No declarar éxito en pruebas no ejecutadas.
+7. Distinguir en los informes: hechos confirmados, inferencias, propuestas, cambios realizados y comprobaciones pendientes. Si una parte de este documento difiere del repositorio actual, prevalece el estado comprobado del repositorio; informar la discrepancia antes de decidir cómo proceder.
+8. No incluir credenciales ni información privada innecesaria en documentación, registros o commits.
+3. Estado inicial documentado — Fase 01
+La auditoría manual se hizo a partir de listados CMD y contenido de archivos proporcionados por el usuario. No constituye una inspección directa del repositorio, compilación ni prueba de navegador. Verificar que estos datos sigan vigentes.
+3.1 Estructura observada
+PortfolioGame/
+├── .github/                 [contenido no inspeccionado]
+├── .gitignore
+├── .jekyll-cache/            [generado]
+├── .sass-cache/              [generado]
+├── assets/
+│   ├── css/
+│   │   └── main.scss
+│   └── image/
+│       └── hud/
+│           └── SVG/
+│               └── GamePortfolio.svg
+├── docker-compose.yaml
+├── Dockerfile
+├── favicon.ico
+├── Gemfile
+├── Gemfile.lock
+├── index.md
+├── portfolio/
+│   └── index.html
+├── _config.yml
+├── _config_docker.yml
+├── _data/
+│   ├── contact_links.yml
+│   ├── navigation.yml
+│   └── portfolio.yml
+├── _includes/
+│   ├── contact-links.html
+│   ├── footer.html
+│   ├── nav.html
+│   └── contact-icons/
+│       ├── email.svg
+│       ├── github.svg
+│       ├── linkedin.svg
+│       └── orcid.svg
+├── _layouts/
+│   ├── default.html
+│   └── portfolio.html
+├── _pages/
+│   ├── about.md
+│   ├── contact.md
+│   └── skills.md
+├── _portfolio/
+│   ├── project-1.md
+│   ├── project-2.md
+│   └── project-3.md
+├── _sass/
+│   ├── hero.scss
+│   ├── _about.scss
+│   ├── _base.scss
+│   ├── _contact.scss
+│   ├── _nav.scss
+│   ├── _projects.scss
+│   ├── _skills.scss
+│   └── _variables.scss
+└── _site/                    [generado]
+No editar _site, .jekyll-cache ni .sass-cache como fuente. No asumir que existe assets/js/, _includes/hud.html o _sass/_hud.scss: no figuraban en el inventario inicial.
+3.2 Configuración Jekyll confirmada
+- Título del sitio: Ramon L. Diaz - Game Developer.
+- URL: https://rldiaz14.github.io; baseurl: /PortfolioGame.
+- Markdown: Kramdown. _pages está incluido explícitamente.
+- Plugins: jekyll-feed, jekyll-sitemap.
+- Colección portfolio: output: true; permalink /:collection/:path/.
+- Sass: sass_dir: _sass, style: compressed.
+- Bootstrap 5.3.3 desde CDN (CSS y bundle JS).
+- Existen archivos Docker y Gemfile, pero sus contenidos/versiones no se han verificado. No asumir el método de arranque o instalar componentes hasta inspeccionarlos.
+- Mantener compatibilidad con el baseurl; usar relative_url en rutas nuevas de recursos del sitio. No cambiar _config.yml para resolver un problema local de maquetación.
+3.3 Plantillas, páginas y componentes
+Archivo	Función y dependencia verificadas
+_layouts/default.html	HTML completo; Bootstrap CSS, Google Fonts, main.css, nav, content y footer.
+_layouts/portfolio.html	HTML completo independiente; Bootstrap CSS, main.css, nav, título/tags, marcador multimedia, contenido en col-md-8 y footer. No hereda default.
+index.md	Usa layout default; Hero, About, Skills, Projects, Contact. HUD actual directamente en Hero. Tres tarjetas de proyectos manuales.
+portfolio/index.html	Catálogo independiente con Front Matter vacío; recorre site.portfolio. Usa nav y footer. Rutas con /PortfolioGame literal.
+_includes/nav.html	Navbar Bootstrap navbar-expand-lg fixed-top; enlaces de site.data.navigation, marca RLD.dev, Academic Site.
+_includes/footer.html	Footer, Bootstrap bundle 5.3.3 e IntersectionObserver para .fade-in.
+assets/css/main.scss	Entrada de compilación Sass con Front Matter.
+_data/navigation.yml	Referenciado desde nav; contenido todavía no inspeccionado.
+
+
+No asumir que portfolio.yml alimenta el catálogo: el código observado usa site.portfolio. Los Front Matter de los proyectos y las páginas _pages quedan por verificar si resultan relevantes.
+3.4 Orden real de Sass
+@import 'variables';
+@import 'base';
+@import 'nav';
+@import 'about';
+@import 'skills';
+@import 'projects';
+@import 'contact';
+@import 'hero';
+hero.scss no tiene prefijo _; conservar su nombre. hero.scss y _base.scss también importan variables. No eliminar esas importaciones automáticamente ni migrar a @use sin evaluar compatibilidad y alcance.
+3.5 Identidad visual global confirmada
+Variable	Valor
+$bg	#080c10
+$bg2	#0d1218
+$bg3	#121820
+$accent	#00e5ff
+$accent2	#7c3aed
+$accent3	#f97316
+$text	#c8d6e5
+$muted	#607080
+$border	rgba(0,229,255,0.15)
+$card-bg	rgba(13,18,24,0.9)
+$mono	Share Tech Mono, monospace
+$sans	Barlow, sans-serif
+$display	Barlow Condensed, sans-serif
+
+3.6 Cierre de la Fase 01 — Paso 1.5.3
+
+**Estado: Fase 01 completada.**
+
+- Evidencia local: registro del contenedor `portfoliogame-phase-01-validated-1b0daea5`, finalizado con código 0. El registro confirma `BUNDLE_FROZEN=true`, Ruby 3.2.11, Bundler 4.0.10 y Jekyll 4.4.1.
+- Las compilaciones de producción (`baseurl` `/PortfolioGame`) y Docker (`baseurl` vacío) finalizaron correctamente con las 37 dependencias originales fijadas en `Gemfile.lock`. En ambas salidas, la portada, `main.css` y `GamePortfolio.svg` respondieron HTTP 200.
+- En ambas salidas, `AGENTS.md` quedó excluido y devolvió HTTP 404. El SVG generado coincidió byte por byte con el original.
+
+**Siguiente etapa: Fase 02 — Construcción del componente GamePortfolio HUD.** Su inicio requiere autorización específica.
+
+4. Cierre de la Fase 02 — Construcción del componente GamePortfolio HUD
+
+**Estado: Fase 02 completada.**
+
+- `index.md` integra `_includes/hud.html` una sola vez. El HTML de ambas compilaciones contiene una única instancia dentro de `#hero`, con el mismo marcado y atributos que en la Fase 01.
+- La regla `#hero .hero-hud` se mantiene en `_sass/_hud.scss` y aparece una sola vez en el CSS compilado. Sus declaraciones, los estilos de ambos botones y el resto del CSS coinciden con la referencia de la Fase 01.
+- Las compilaciones de producción (`baseurl` `/PortfolioGame`) y Docker (`baseurl` vacío) pasaron con Ruby 3.2.11, Bundler 4.0.10, `BUNDLE_FROZEN=true` y Jekyll 4.4.1. El contenedor de auditoría `portfoliogame-phase-02-audit-48516e6f` registró ambos resultados. `Gemfile.lock` quedó intacto y ambos SVG generados coincidieron byte por byte con el original.
+- `git diff --check` terminó con código 0. Git advierte de una futura conversión LF a CRLF en `.gitignore`. La advertencia no bloquea el cierre.
+
+**Fase 03 pendiente de autorización.**

@@ -1,0 +1,20 @@
+- title: "Project 1"
+  url: "/portfolio/project-1/"
+  tags: ["AR/VR", "Unity"]
+  excerpt: ""
+  featured: true
+  order: 1
+
+- title: "Project 2"
+  url: "/portfolio/project-2/"
+  tags: ["Deep RL", "Python"]
+  excerpt: ""
+  featured: true
+  order: 2
+
+- title: "Project 3"
+  url: "/portfolio/project-3/"
+  tags: ["PCG", "Unreal"]
+  excerpt: ""
+  featured: true
+  order: 3

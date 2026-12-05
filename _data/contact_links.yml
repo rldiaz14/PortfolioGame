@@ -1,0 +1,19 @@
+- label: "Email"
+  url: "mailto:rldiaz14.1@gmail.com"
+  icon: "contact-icons/email.svg"
+
+- label: "GitHub"
+  url: "https://github.com/rldiaz14"
+  icon: "contact-icons/github.svg"
+  new_tab: true
+
+- label: "LinkedIn"
+  url: "https://www.linkedin.com/in/rldiaz14/"
+  icon: "contact-icons/linkedin.svg"
+  new_tab: true
+
+- label: "ORCID"
+  url: "https://orcid.org/0009-0007-4248-3935"
+  icon: "contact-icons/orcid.svg"
+  new_tab: true
+

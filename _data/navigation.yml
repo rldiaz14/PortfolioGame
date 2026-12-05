@@ -1,11 +1,11 @@
 - title: "About"
-  url: "/PortfolioGame/about/"
+  url: "/about/"
 
 - title: "Skills"
-  url: "/PortfolioGame/skills/"
+  url: "/skills/"
 
 - title: "Portfolio"
-  url: "/PortfolioGame/portfolio/"
+  url: "/portfolio/"
 
 - title: "Contact"
-  url: "/PortfolioGame/contact/"
+  url: "/contact/"
