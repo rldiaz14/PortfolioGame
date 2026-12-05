@@ -22,3 +22,64 @@
   margin-bottom: clamp(1rem, 3vw, 2.5rem);
   position: relative;
 }
+
+// HUD Identity
+#hero .hud-identity {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+// HUD Identity Typography
+#hero .hud-identity .hero-tag {
+  font-size: 9px;
+  margin-bottom: 4px;
+  justify-content: center;
+}
+
+#hero .hud-identity .hero-name {
+  font-size: 36px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+#hero .hud-identity .hero-name .highlight {
+  display: inline;
+}
+
+#hero .hud-identity .hero-role {
+  font-size: 10px;
+  line-height: 1.3;
+  margin-bottom: 0;
+  max-width: 100%;
+}
+
+#hero .hud-identity .cursor {
+  width: 5px;
+  height: 12px;
+}
+
+// HUD Identity Positioning
+@media (min-width: 992px) {
+  #hero .hud-container {
+    margin-bottom: clamp(1rem, 3vw, 2.5rem);
+  }
+
+  #hero .hero-hud {
+    margin-bottom: 0;
+    z-index: 1;
+  }
+
+  #hero .hud-identity {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 34.375%;
+    z-index: 2;
+  }
+}

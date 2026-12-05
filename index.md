@@ -9,14 +9,17 @@ title: "Home"
 
   <div class="hud-container">
     {% include hud.html %}
+
+  <div class="hud-identity">
+    <div class="hero-tag">Game Developer & AI Engineer</div>
+    <h1 class="hero-name">
+      Ramon L.
+        <span class="highlight">Diaz<span class="cursor"></span></span>
+      </h1>
+      <div class="hero-role">Building worlds · Training agents · Exploring realities</div>
+    </div>
   </div>
 
-  <div class="hero-tag">Game Developer & AI Engineer</div>
-  <h1 class="hero-name">
-    Ramon L.
-    <span class="highlight">Diaz<span class="cursor"></span></span>
-  </h1>
-  <div class="hero-role">Building worlds · Training agents · Exploring realities</div>
   <p class="hero-desc">
     CS graduate from Drexel University. I build games that push boundaries — from
     procedurally generated worlds to AI-driven agents. Interested in AR/VR, deep

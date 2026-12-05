@@ -171,3 +171,24 @@ La auditoría confirmó `position: relative` en ambos elementos. La medición ma
 **Incidente de regeneración.** Durante la prueba manual, Jekyll incorporó los cambios tras reiniciar el servicio Docker. La causa de la falta de regeneración automática queda pendiente de determinar.
 
 **Implementación 02 — HUD Identity pendiente de autorización.**
+
+6. Fase 03 — Implementación 02: HUD Identity
+
+**Estado: técnicamente validada, pendiente de commit y push.**
+
+Rama `feature/hud-integration`, con `20372dd` como commit de referencia.
+
+- `index.md` integra una única `.hud-identity` como hija directa de `.hud-container`, junto a `.hero-hud`. Agrupa la etiqueta, el nombre y el subtítulo existentes.
+- `_sass/_hud.scss` centra la identidad con Flexbox y fija la etiqueta en 9 px, el nombre en 36 px y el subtítulo en 10 px. El apellido se muestra en línea y el cursor mide 5 × 12 px.
+- Por debajo de 992 px, la identidad tiene `position: relative`, ocupa el ancho del contenedor y queda debajo del SVG. Desde 992 px, usa `position: absolute`, `top: 50%`, `left: 50%`, `transform: translate(-50%, -50%)` y un ancho de 34,375 %. El marco queda en `z-index: 1` y la identidad en `z-index: 2`. La desviación medida respecto al centro del SVG fue de 0 px en ambos ejes en escritorio.
+- Las pruebas en 390, 768, 991, 992, 1024, 1440 y 1920 px confirmaron el cambio de disposición en 992 px y la proporción 16:5 del marco. No se observaron desbordamientos, recortes ni cruces del texto con las piezas del SVG.
+- El SVG generado en ambas compilaciones coincide byte por byte con el de `20372dd`. La copia local difiere únicamente en los finales de línea LF/CRLF, una observación no bloqueante.
+- Se conservaron los textos, las etiquetas, los destinos y los estilos de los botones, junto con las demás secciones. En ambas salidas, las otras siete páginas HTML coincidieron byte por byte con la referencia. Los cambios locales pendientes de contacto quedaron fuera de la validación.
+- Pages (`/PortfolioGame/`) y Docker (`/`) compilaron correctamente con Jekyll 4.4.1, Bundler 4.0.10 y `BUNDLE_FROZEN=true`. Se verificó que la corrección manual posterior en `index.md` solo quitó los espacios sobrantes detectados en la línea 20. `git diff --check 20372dd -- index.md _sass/_hud.scss` terminó con código `0`.
+
+**Observaciones pendientes**
+
+- Fase 04. Refinar el tamaño y el contraste de la etiqueta y del subtítulo, especialmente el subtítulo gris sobre el fondo azul oscuro. Evaluar tipografía adaptable, el tamaño relativo de la identidad en marcos amplios y la transición de disposición entre 991 y 992 px.
+- Regeneración de Jekyll. Se reportó que el problema de regeneración automática volvió a ocurrir. La causa sigue sin determinarse. La auditoría usó una compilación aislada y no volvió a probar el servicio con la vigilancia de archivos activa.
+
+**Fase 04 pendiente de autorización.**
