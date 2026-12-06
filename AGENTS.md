@@ -148,7 +148,7 @@ $display	Barlow Condensed, sans-serif
 
 5. Fase 03 — Implementación 01: HUD Container
 
-**Estado: técnicamente validada, pendiente de commit y push.**
+**Estado: técnicamente validada. Checkpoint 01 (`20372dd`) publicado en `origin/feature/hud-integration`.**
 
 Rama `feature/hud-integration`, con `c4c01e6` como commit base.
 
@@ -174,7 +174,7 @@ La auditoría confirmó `position: relative` en ambos elementos. La medición ma
 
 6. Fase 03 — Implementación 02: HUD Identity
 
-**Estado: técnicamente validada, pendiente de commit y push.**
+**Estado: técnicamente validada. Checkpoint 02 (`8091003`) publicado en `origin/feature/hud-integration`.**
 
 Rama `feature/hud-integration`, con `20372dd` como commit de referencia.
 
@@ -192,3 +192,75 @@ Rama `feature/hud-integration`, con `20372dd` como commit de referencia.
 - Regeneración de Jekyll. Se reportó que el problema de regeneración automática volvió a ocurrir. La causa sigue sin determinarse. La auditoría usó una compilación aislada y no volvió a probar el servicio con la vigilancia de archivos activa.
 
 **Fase 04 pendiente de autorización.**
+
+7. Fase 04 — Implementación 01. Tipografía y arquitectura adaptable del HUD
+
+**Estado: implementación completada y validada técnicamente. Veredicto: PASS WITH OBSERVATIONS.**
+
+Paso 4.1.10. Rama `feature/hud-integration`. Checkpoint de referencia `8091003`.
+
+7.1 Arquitectura y tipografía
+
+- CSS Grid proporcional sustituye el posicionamiento absoluto de la identidad. El HUD conserva `GamePortfolio.svg` como una sola imagen, con `viewBox` de 1920 × 600 y proporción 16:5.
+- Desde 992 px, las columnas son `21fr / 22fr / 21fr` y las filas `71fr / 158fr / 71fr`. El SVG abarca toda la cuadrícula y la identidad ocupa la celda central. Su área segura es de 660 × 316 unidades del SVG.
+- Por debajo de 992 px, el Grid usa tres filas automáticas. `display: contents` deja que la etiqueta ocupe la fila superior, que el nombre se superponga al centro del SVG y que el subtítulo quede debajo. El nombre queda dentro del marco en ambas disposiciones.
+- Las propiedades `--hud-*` centralizan tamaños, espaciado y cursor. Las unidades `cqi` escalan según el ancho del contenedor. El nombre usa `min(6.1875cqi, 5rem)` en móvil y `min(18cqi, 5rem)` en escritorio. `min()` limita los tamaños máximos y `clamp()` acota la etiqueta y el subtítulo en móvil. El cursor escala con el nombre y mide `0.087em × 0.312em`.
+- El subtítulo usa la variable Sass existente `$text` (`#c8d6e5`). El contraste calculado es 10,54:1 sobre el azul del SVG y 13,27:1 sobre el fondo base de la página.
+
+7.2 Evidencia de validación
+
+- Las pruebas manuales reportadas y la auditoría independiente de Codex abarcaron 320, 390, 768, 991, 992, 1012, 1440 y 1920 píxeles CSS. Las mediciones independientes confirmaron la geometría 16:5, la transición automática en 992 px y el nombre en una línea dentro de la zona central en los ocho anchos.
+- La inspección en el navegador integrado confirmó las capas y la composición del HUD en las vistas examinadas. El nombre resultó pequeño a 320 px y la etiqueta y el subtítulo cambiaron de tamaño al pasar de 991 a 992 px. Quedan pendientes las pruebas en otros motores, con zoom real y con aumento de fuente.
+- El marcado permanente de `#hero` y `_includes/hud.html` carece de estilos temporales en línea. El SVG local y las dos salidas compiladas coinciden byte por byte con el SVG de `8091003`.
+- La validación del paso 4.1.9.6 compiló la configuración de desarrollo Docker (ruta base vacía) y la configuración de producción Pages (`/PortfolioGame/`) con código de salida 0 en ambas. Se usaron Ruby 3.2.11, RubyGems 3.4.19, Bundler 4.0.10, Jekyll 4.4.1 y `BUNDLE_FROZEN=true`. Las 37 gemas cargadas coincidieron por nombre, versión y plataforma con `Gemfile.lock`.
+- No se detectaron regresiones nuevas en los artefactos. Los ocho HTML coincidieron con la referencia. Las diferencias esperadas se limitaron al CSS del HUD, su mapa de fuentes y las marcas de tiempo de los metadatos generados. La portada, el CSS y el SVG devolvieron HTTP 200 en ambas salidas. `AGENTS.md` quedó excluido y devolvió HTTP 404.
+- `git diff --check 8091003` terminó con código 0. La advertencia LF/CRLF de `_includes/contact-links.html` y los avisos preexistentes de Sass `@import` fueron no bloqueantes. Los cambios de contacto se conservaron y quedaron fuera de las compilaciones de validación.
+
+7.3 Incidencias pendientes
+
+| Identificador | Observación | Prioridad | Fase |
+| --- | --- | --- | --- |
+| HUD-001 | Nombre pequeño a 320 px. | Media | 05 |
+| HUD-002 | Compatibilidad con cqi, media queries y display: contents. | Media | 05 |
+| HUD-003 | Zoom real y aumento de fuentes pendientes de validar. | Alta | 05 |
+| NAV-001 | Contraste insuficiente de navegación. | Alta | 05 |
+| NAV-002 | Menú móvil transparente superpuesto al HUD. | Alta | 05 |
+| NAV-003 | Botón de navegación sin nombre accesible ni aria-controls. | Alta | 05 |
+| PRJ-001 | Desbordamiento horizontal de Projects Grid a 320 px. | Alta | 05 |
+| HERO-001 | Contraste insuficiente de la descripción del Hero. | Media | 04.2 |
+| SCSS-001 | Deprecación de Sass @import. | Baja | Mantenimiento |
+| TEST-001 | Advertencias del navegador no reproducidas por Codex. | Baja | 08 |
+| BUILD-001 | Referencia absoluta al CSS en portfolio/index.html. HTTP 404 en Docker. | Media | 08 |
+
+**Evidencia de PRJ-001:** El Grid de proyectos
+disponía de 240 px, pero generaba columnas de
+320 px. El documento presentaba un desbordamiento
+horizontal de 40 px.
+
+La modificación temporal de grid-template-columns
+a minmax(0, 1fr) eliminó el desbordamiento y
+restauró la escala del viewport a 1.
+
+La modificación temporal fue eliminada.
+La corrección permanente queda pendiente
+para la Fase 05.
+
+7.4 Limitaciones de la validación
+
+- La configuración de producción de GitHub Pages
+  fue reproducida localmente.
+- La ejecución remota de GitHub Actions y el
+  despliegue permanecen sin verificar.
+- Las pruebas entre motores de navegador, zoom
+  real y accesibilidad integral están pendientes.
+- No se detectaron nuevas regresiones dentro
+  del alcance evaluado.
+- Los cambios locales de los archivos de contacto
+  quedan excluidos de este checkpoint.
+
+7.5 Checkpoint 01
+
+**Estado: implementación técnicamente validada
+y documentada. Pendiente de commit y push.**
+
+Veredicto: PASS WITH OBSERVATIONS.
