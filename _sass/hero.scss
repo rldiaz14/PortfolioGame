@@ -1,6 +1,13 @@
 @import 'variables';
 
 #hero {
+  // Hero Content Configuration
+  --hero-content-width: 65ch;
+  --hero-content-font-size: clamp(1rem, 0.9rem + 0.25vw, 1.125rem);
+  --hero-content-spacing: clamp(1rem, 2vw, 2rem);
+  --hero-cta-spacing: clamp(1.5rem, 2.5vw, 2.5rem);
+
+
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -71,16 +78,34 @@ h1.hero-name {
   margin-bottom: 2rem;
 }
 
-.hero-desc {
-  max-width: 520px;
-  font-size: 15px;
-  color: $muted;
-  line-height: 1.8;
-  margin-bottom: 3rem;
+// Hero Composition Spacing
+section#hero > .hud-container {
+  margin-bottom: var(--hero-content-spacing);
 }
 
-.hero-cta {
+#hero >.hero-desc {
+  width: 100%;
+  max-width: var(--hero-content-width);
+  margin-inline: auto;
+  font-family: $sans;
+  font-size: var(--hero-content-font-size);
+  color: $text;
+  line-height: 1.8;
+  text-align: left;
+  margin-bottom: var(--hero-cta-spacing);
+}
+
+// Hero Content Actions
+#hero > .hero-cta {
+  width: 100%;
+  max-width: var(--hero-content-width);
+  margin-inline: auto;
+
+  font-family: $sans;
+  font-size: var(--hero-content-font-size);
+
   display: flex;
+  justify-content: flex-start;
   gap: 1rem;
   flex-wrap: wrap;
 }
